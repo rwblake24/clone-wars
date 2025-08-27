@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@latest/css/materialdesignicons.min.css">
+
+  <script id="debug-script" src="https://cdn.jsdelivr.net/gh/MickShannahan/style-debug@latest/debug.min.js"
+    defer></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"
+    defer></script>
+
+  <link rel="stylesheet" href="styles.css">
+  <title>Clone Wars Lab</title>
+</head>
+
+<body class=" debug bg-light">
+  <!--SECTION Header-->
+  <header
+    class="container-fluid hero-section d-flex flex-column justify-content-center align-items-center p-5 text-center"
+    id="home">
+    <span class="mdi mdi-horse-variant text-light large-font"></span>
+    <h1 class="text-light">Welcome to Knight Studios</h1>
+    <p class="text-light">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti accusamus voluptates
+      provident iure, amet praesentium iusto laboriosam labore alias nihil corporis id tenetur. Obcaecati eos aspernatur
+      dolor dicta necessitatibus laudantium.</p>
+    <button class="btn btn-success mt-3">Get Started</button>
+  </header>
+  <!--SECTION nav bar-->
+  <nav class="navbar navbar-expand-sm bg-body-tertiary shadow-sm sticky-top bg-light">
+    <div class="container-fluid">
+      <div class="navbar-brand d-flex align-items-center">
+        <span class="mdi mdi-horse-variant fs-1 me-2"></span>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+        aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-2 my-2 my-md-0">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+          <li class="nav-item"><a class="nav-link" href="#dropdowns">Dropdowns</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+    <!--SECTION Dropdowns-->
+    <section id="dropdowns" class="container-fluid py-5">
+      <div class="row d-flex align-items-center justify-content-center">
+        <div class="col-md-6 p-5">
+          <h3 class="fs-5"><span class="fw-light">Maiores odit est nostrum repudiandae</span> iure rem non
+            exercitationem omnis expedita!</h3>
+          <p class="smaller-font text-secondary">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quaerat ipsum
+            facere suscipit beatae.</p>
+          <div class="accordion" id="accordion1">
+            <div class="accordion-item mb-2 shadow-sm border-0">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed small-font  fw-medium text-success" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#collapseOne">01 Repellendus reprehenderit aliquid
+                  fuga</button>
+              </h4>
+              <div id="collapseOne" class="accordion-collapse collapse smaller-font" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-secondary">Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+                  Earum placeat optio, doloribus unde minus voluptatibus eius itaque veritatis obcaecati illo architecto
+                  alias nisi corporis, dolore sunt, quae atque. Officia, labore.</div>
+              </div>
+            </div>
+            <div class="accordion-item mb-2 shadow-sm border-0">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed small-font text-success fw-medium" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#collapseTwo">02 Dicta dolore ab fugit optio deleniti
+                  fugiat</button>
+              </h4>
+              <div id="collapseTwo" class="accordion-collapse collapse smaller-font" data-bs-parent="#accordionExample">
+                <div class="accordion-body text-secondary">Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Incidunt sit corrupti architecto odio numquam, amet fugit quos ut suscipit et recusandae cum porro.
+                  Nobis nesciunt nulla molestias enim consectetur cupiditate!</div>
+              </div>
+            </div>
+            <div class="accordion-item mb-2 shadow-sm border-0">
+              <h4 class="accordion-header">
+                <button class="accordion-button collapsed small-font text-success fw-medium" type="button"
+                  data-bs-toggle="collapse" data-bs-target="#collapseThree">03 Consequatur quae nemo quos
+                  nostrum?</button>
+              </h4>
+              <div id="collapseThree" class="accordion-collapse collapse smaller-font"
+                data-bs-parent="#accordionExample">
+                <div class="accordion-body text-secondary">Lorem ipsum dolor sit, amet consectetur adipisicing elit.
+                  Vero molestiae non ex optio deleniti nemo maxime iste ab, consequatur obcaecati laudantium? Dolorem ab
+                  inventore nobis molestiae eum aliquid veniam nesciunt!</div>
+              </div>
+            </div>
+
+            <!--picture and play button-->
+          </div>
+        </div>
+        <div class="col-md-6 bg-image d-flex align-items-center justify-content-center">
+          <div class="large-font">
+            <a src="" href="" class="text-success"><span class="mdi mdi-play-circle"></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--SECTION pricing-->
+    <section id="pricing" class="container-fluid py-5">
+      <div class="container">
+        <h2 class="text-center text-dark fw-medium">PRICING</h2>
+        <p class="text-center mb-5 text-secondary">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        <div class="row justify-content-center text-center g-4 ">
+
+          <!-- Free Card-->
+          <div class="col-md-4 ">
+            <div class="card shadow-sm border-0 p-4 g-2 h-100">
+              <p class="small-font fw-bold mb-4">Free</p>
+              <h3 class="mb-3">$0<span class="small-font fw-light">/month</span></h3>
+              <p class="smaller-font fw-medium mb-1">cool stuff</p>
+              <p class="smaller-font fw-medium mb-1">cooler stuff</p>
+              <p class="smaller-font fw-medium mb-1">even cooler stuff</p>
+              <p class="smaller-font fw-light mb-1 text-secondary"><s>really cool stuff</s></p>
+              <p class="smaller-font fw-light mb-4 text-secondary"><s>the coolest stuff</s></p>
+              <button class="btn btn-outline-success">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- Business Card-->
+          <div class="col-md-4">
+            <div class="card border-success-subtle shadow-sm p-4 g-2 h-100">
+              <div class="position-absolute top-0 start-50 translate-middle-x"><span
+                  class="badge rounded-pill smaller-font bg-success-subtle text-success fw-medium px-2 py-1">Recommended</span>
+              </div>
+              <p class="small-font fw-bold mb-4">Business</p>
+              <h3 class="mb-3">$19<span class="small-font fw-light">/month</span></h3>
+              <p class="smaller-font fw-medium mb-1">cool stuff</p>
+              <p class="smaller-font fw-medium mb-1">cooler stuff</p>
+              <p class="smaller-font fw-medium mb-1">even cooler stuff</p>
+              <p class="smaller-font fw-medium mb-1">really cool stuff</p>
+              <p class="smaller-font fw-light mb-4 text-secondary"><s>the coolest stuff</s></p>
+              <button class="btn btn-success">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- Developer Card-->
+          <div class="col-md-4">
+            <div class="card shadow-sm border-0 p-4 g-2 h-100">
+              <p class="small-font fw-bold mb-4">Developer</p>
+              <h3 class="mb-3">$29<span class="small-font fw-light">/month</span></h3>
+              <p class="smaller-font fw-medium mb-1">cool stuff</p>
+              <p class="smaller-font fw-medium mb-1">cooler stuff</p>
+              <p class="smaller-font fw-medium mb-1">even cooler stuff</p>
+              <p class="smaller-font fw-medium mb-1">really cool stuff</p>
+              <p class="smaller-font fw-medium mb-4">the coolest stuff</p>
+              <button class="btn btn-outline-success">Buy Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--SECTION Contact-->
+    <section id="contact" class="container-fluid py-3">
+      <div class="container">
+        <h2 class="text-center text-dark fw-medium">CONTACT</h2>
+        <p class="text-center mb-5 text-secondary">Lorem ipsum dolor, sit amet consectetur adipisicing elit.</p>
+        <div class="row justify-content-center text-center gap-4">
+          <!-- Contact Info-->
+          <div class="col-md-3 card shadow-sm border-0">
+            <div class="row ">
+              <div class="col-3 align-items-center justify-content-center pt-5">
+                <span class="mdi mdi-map-marker-outline fs-2 text-success"></span>
+              </div>
+              <div class="col-9 text-start justify-content-center pt-5">
+                <h4>Location</h4>
+                <p class="smaller-font">1234 Street Ave. Potato Kingdom, USA</p>
+              </div>
+              <div class="col-3 align-items-center justify-content-center pt-5">
+                <span class="mdi mdi-email-fast-outline fs-2 text-success"></span>
+              </div>
+              <div class="col-9 text-start justify-content-center pt-5">
+                <h4>Email</h4>
+                <p class="smaller-font">dude@knight.com</p>
+              </div>
+
+              <div class="col-3 align-items-center justify-content-center pt-5">
+                <span class="mdi mdi-phone-classic fs-2 text-success"></span>
+              </div>
+              <div class="col-9 text-start justify-content-center pt-5">
+                <h4>Call</h4>
+                <p class="smaller-font">+1(208) 555-1234</p>
+              </div>
+            </div>
+          </div>
+
+          <!--Contact Form-->
+          <div class="col-md-8 card shadow-sm border-0 p-4">
+            <form>
+              <div class="row justify-content-center text-center g-4">
+                <div class="col-md-6 p-2">
+                  <input type="text" class="form-control smaller-font fw-medium" id="Name" placeholder="Full Name">
+                </div>
+                <div class="col-md-6 p-2">
+                  <input type="text" class="form-control smaller-font fw-medium" id="Email" placeholder="Email">
+                </div>
+                <div class="col-12 p-2">
+                  <input type="text" class="form-control smaller-font fw-medium" id="subject" placeholder="Subject">
+                </div>
+                <div class="col-12 p-2">
+                  <textarea class="form-control smaller-font fw-medium" Id="textbox" rows="4"
+                    placeholder="Message"></textarea>
+                </div>
+                <div>
+                  <button class="btn btn-success smaller-font fw-medium">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!--SECTION footer-->
+  <footer class="container-fluid footer-image d-flex flex-column justify-content-center align-items-center mt-5">
+    <div class="container">
+      <div class="row d-flex flex-column justify-content-center align-items-center text-center">
+        <span class="mdi mdi-horse-variant text-light large-font"></span>
+        <h1 class="text-light">Knight</h1>
+        <p class="text-light small-font fst-italic">Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum
+          deleniti facilis aliquam rem </p>
+        <div class="input-group">
+          <input type="text" class="form-control smaller-font" placeholder="Enter Your Email">
+          <button class="btn btn-success smaller-font" type="button" id="button-addon2">Subscribe</button>
+        </div>
+        <div>
+          <a class="btn text-success fw-bold fs-2" href="#">
+            <span class="mdi mdi-twitter"></span></a>
+          <a class="btn text-success fw-bold fs-2" href="#"><span class="mdi mdi-instagram"></span></a>
+          <a class="btn text-success fw-bold fs-2" href="#">
+            <span class="mdi mdi-facebook"></span></a>
+          <a class="btn text-success fw-bold fs-2" href="#">
+            <span class="mdi mdi-linkedin"></span></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
